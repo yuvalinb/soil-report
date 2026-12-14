@@ -230,8 +230,8 @@
         const sb = supabase.createClient(SUPABASE_URL, ANON_KEY);
 
         // The view, mirrored in the URL hash so a reload stays on the same page.
-        const ALLOWED = ["page", "sensor", "gateway", "hours", "from", "until", "tz", "cal"];
-        const DEFAULTS = { page: "overview", hours: "168", tz: "Asia/Jerusalem", cal: "mineral" };
+        const ALLOWED = ["page", "sensor", "gateway", "hours", "from", "until", "tz", "cal", "show"];
+        const DEFAULTS = { page: "overview", hours: "168", tz: "Asia/Jerusalem", cal: "mineral", show: "vwc" };
         const params = {};
         function fromHash() {
           for (const k of Object.keys(params)) delete params[k];
